@@ -1,0 +1,90 @@
+.placement-list-container {
+  background-color: #f4f7fb;
+  padding: 30px;
+  border-radius: 15px;
+  margin: 20px auto;
+  max-width: 1000px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.placement-list-container h2 {
+  text-align: center;
+  color: #003366;
+  margin-bottom: 25px;
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+.no-data {
+  text-align: center;
+  color: #999;
+  font-size: 1.1rem;
+}
+
+.placement-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 20px;
+}
+
+.placement-card {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.placement-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.1);
+}
+
+.placement-details h3 {
+  margin: 0;
+  color: #003366;
+  font-size: 1.3rem;
+}
+
+.placement-details p {
+  margin: 6px 0;
+  color: #444;
+  font-size: 0.95rem;
+}
+
+.card-buttons {
+  margin-top: 15px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.edit-btn,
+.delete-btn {
+  flex: 1;
+  margin: 0 5px;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+.edit-btn {
+  background-color: #003366;
+  color: white;
+}
+
+.edit-btn:hover {
+  background-color: #0059b3;
+}
+
+.delete-btn {
+  background-color: #cc0000;
+  color: white;
+}
+
+.delete-btn:hover {
+  background-color: #e60000;
+}

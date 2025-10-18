@@ -1,0 +1,91 @@
+/* Main container */
+.App {
+  text-align: center;
+  background-color: #f8f9fa;
+  min-height: 100vh;
+  padding: 40px 20px;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Heading */
+h1 {
+  color: #2c3e50;
+  margin-bottom: 30px;
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+/* Form container */
+form {
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 25px;
+  margin: 20px auto;
+  max-width: 500px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Input fields */
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+/* Submit button */
+button {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+/* Placement list styling */
+.placement-list {
+  margin: 40px auto;
+  max-width: 800px;
+}
+
+.placement-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  text-align: left;
+  margin-bottom: 15px;
+  transition: transform 0.2s ease-in-out;
+}
+
+.placement-card:hover {
+  transform: scale(1.02);
+}
+
+.placement-card h3 {
+  color: #34495e;
+  margin-bottom: 8px;
+}
+
+.placement-card p {
+  margin: 5px 0;
+  color: #555;
+  font-size: 14px;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+  form, .placement-list {
+    width: 90%;
+  }
+}
